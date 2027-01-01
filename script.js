@@ -2,15 +2,15 @@
 const SITE_CONFIG = {
   wechat: "Fzzztq333",
   videos: {
-    "CHARACTER MONTAGE / 01": "assets/media/角色混剪1.mp4",
-    "CHARACTER MONTAGE / 02": "assets/media/角色混剪2.mp4",
-    "CHARACTER MONTAGE / 03": "assets/media/角色混剪3.mp4",
-    "CHARACTER MONTAGE / 04": "assets/media/角色混剪4.mp4",
-    "GAME EDITING / 01": "assets/media/瓦3.mp4",
-    "GAME EDITING / 02": "assets/media/王者1.mp4",
-    "GAME EDITING / 03": "assets/media/王者2.mp4",
-    "GAME EDITING / 04": "assets/media/瓦1.mp4",
-    "GAME EDITING / 05": "assets/media/瓦2.mp4"
+    "CHARACTER MONTAGE / 01": "media/角色混剪1.mp4",
+    "CHARACTER MONTAGE / 02": "media/角色混剪2.mp4",
+    "CHARACTER MONTAGE / 03": "media/角色混剪3.mp4",
+    "CHARACTER MONTAGE / 04": "media/角色混剪4.mp4",
+    "GAME EDITING / 01": "media/瓦3.mp4",
+    "GAME EDITING / 02": "media/王者1.mp4",
+    "GAME EDITING / 03": "media/王者2.mp4",
+    "GAME EDITING / 04": "media/瓦1.mp4",
+    "GAME EDITING / 05": "media/瓦2.mp4"
   }
 };
 
